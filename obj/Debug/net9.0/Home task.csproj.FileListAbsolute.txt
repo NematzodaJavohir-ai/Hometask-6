@@ -1,0 +1,14 @@
+C:\Users\j7\OneDrive\Desktop\C#\Home task\bin\Debug\net9.0\Home task.exe
+C:\Users\j7\OneDrive\Desktop\C#\Home task\bin\Debug\net9.0\Home task.deps.json
+C:\Users\j7\OneDrive\Desktop\C#\Home task\bin\Debug\net9.0\Home task.runtimeconfig.json
+C:\Users\j7\OneDrive\Desktop\C#\Home task\bin\Debug\net9.0\Home task.dll
+C:\Users\j7\OneDrive\Desktop\C#\Home task\bin\Debug\net9.0\Home task.pdb
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.AssemblyInfoInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.AssemblyInfo.cs
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.csproj.CoreCompileInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.dll
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\refint\Home task.dll
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.pdb
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\Home task.genruntimeconfig.cache
+C:\Users\j7\OneDrive\Desktop\C#\Home task\obj\Debug\net9.0\ref\Home task.dll
